@@ -38,27 +38,71 @@ def get_neighbors(maze,position):
 
     return neighbors
 
+
 def bfs(maze, start, end):
+
     queue = deque([start])
     visited = {start}
-    parent ={}
+    parent = {}
     explored_order = []
 
-    explored = 0
-
     while queue:
+
         current = queue.popleft()
         explored_order.append(current)
 
-        explored += 1
-
         if current == end:
-            return True , parent , explored
+            return True, parent, explored_order, len(explored_order)
 
         for neighbor in get_neighbors(maze, current):
+
             if neighbor not in visited:
+
                 visited.add(neighbor)
                 parent[neighbor] = current
                 queue.append(neighbor)
 
-    return False , parent , explored , explored_order
+    return False, parent, explored_order, len(explored_order)
+
+def reconstruct_path(parent, start, end):
+
+    path = []
+    current = end
+
+    while current != start:
+        path.append(current)
+        current = parent[current]
+
+    path.append(start)
+
+    path.reverse()
+
+    return path
+
+
+
+if __name__ == "__main__":
+
+    maze = [
+        ["#", "#", "#", "#", "#"],
+        ["#", "S", ".", ".", "#"],
+        ["#", ".", "#", ".", "#"],
+        ["#", ".", ".", "E", "#"],
+        ["#", "#", "#", "#", "#"]
+    ]
+
+    start = (1, 1)
+    end = (3, 3)
+
+    found, parent, explored_order, explored_count = bfs(
+        maze, start, end
+    )
+
+    if found:
+        path = reconstruct_path(parent, start, end)
+
+        print("Path:", path)
+        print("Path length:", len(path))
+        print("Explored cells:", explored_count)
+    else:
+        print("No path found!")
