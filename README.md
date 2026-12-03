@@ -114,6 +114,6 @@ MazeLab/
 
 <div align="center">
 
-Made by [adeebabdullah-tv](https://github.com/adeebabdullah-tv) • ⭐ Star the repo if you like it!
+Made by [adeebabdullah-tv](https://github.com/adeebabdullah-tv) [haisham-n](https://github.com/haisham-n) • ⭐ Star the repo if you like it!
 
 </div>
