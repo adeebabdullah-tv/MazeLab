@@ -24,6 +24,12 @@
 - 📊 **Live stats panel**: algorithm, cells explored, path length and solve time
 - 📐 **Adjustable maze size**
 
+## 📥 Download
+
+[**Download MazeLab.exe for Windows**](https://github.com/adeebabdullah-tv/MazeLab/releases/latest/download/MazeLab.exe)
+
+No Python needed. Just download and run.
+
 ## 🚀 Quick Start
 
 ```bash
