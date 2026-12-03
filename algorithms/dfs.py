@@ -54,7 +54,7 @@ def dfs(maze, start, end):
         explored += 1
 
         if current == end:
-            return True, parent, explored
+            return True, parent, explored_order, len(explored_order)
 
         for neighbor in get_neighbors(maze, current):
 
@@ -64,4 +64,4 @@ def dfs(maze, start, end):
                 parent[neighbor] = current
                 stack.append(neighbor)
 
-    return False, parent, explored ,explored_order
+    return False, parent, explored_order, len(explored_order)
