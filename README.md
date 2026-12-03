@@ -1,4 +1,4 @@
-<div align="center">
+<img width="997" height="696" alt="image" src="https://github.com/user-attachments/assets/41a0ae84-295b-452e-84b1-fb8e79ad4d50" /><div align="center">
 
 # 🧩 Maze LAB
 
@@ -120,6 +120,6 @@ MazeLab/
 
 <div align="center">
 
-Made by [adeebabdullah-tv](https://github.com/adeebabdullah-tv) [haisham-n](https://github.com/haisham-n) • ⭐ Star the repo if you like it!
+Made by [adeebabdullah-tv](https://github.com/adeebabdullah-tv) [haisham-n](https://github.com/haisham-n) [aashik-mohammed](https://github.com/aashiknavaz) • ⭐ Star the repo if you like it!
 
 </div>
